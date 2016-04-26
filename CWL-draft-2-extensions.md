@@ -17,7 +17,7 @@ hints:
 
 ## Expression context
 
-Most SB tools may use a custom draft-2 expression engine. For this engine, in all expressions at runtime, `$job` variable is bound to an object with `inputs` property which holds the inputs for the run of the tool, as a map of port_id->value (without leading "#" on port ID).
+Most SB tools may use a custom draft-2 expression engine (usually `#cwl-js-engine`). For this engine, in all expressions at runtime, `$job` variable is bound to an object with `inputs` property which holds the inputs for the run of the tool, as a map of port_id->value (without leading "#" on port ID).
 
 Additionally, the `$job` object has the `allocatedResources` property which is an object with `cpu` and `mem` fields. These hold the allocated number of cores and megabytes of RAM.
 
