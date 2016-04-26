@@ -32,14 +32,14 @@ allocatedResources:
   mem: 1024
 ```
 
-### Staging inputs
+## Staging inputs
 
 Inputs with non-null `sbg:stageInput` property imply that they should be staged to the working directory before evaluating expressions or running the command line. Valid values for this property are "link" or "copy". The "copy" option should only be used if the tool modifies the file in-place.
 
 For inputs with this property set, all files on that input will be linked or copied to the root of working directory, with the same original name. If there are any name conflicts, the job will fail. Also, the `path` property of these objects in the `$job` will be updated to refer to staged files.
 
 
-### File metadata
+## File metadata
 
 File objects may contain an additional property `metadata`, which is a Map<string, string>. If any tools make use of this property, they should have the `class: sbg:MetadataRequirement` listed in the `requirements` array.
 
