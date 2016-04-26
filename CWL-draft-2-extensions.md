@@ -41,6 +41,6 @@ For inputs with this property set, all files on that input will be linked or cop
 
 ## File metadata
 
-File objects may contain an additional property `metadata`, which is a Map<string, string>. If any tools make use of this property, they should have the `class: sbg:MetadataRequirement` listed in the `requirements` array.
+File objects may contain an additional property `metadata`, which is a `Map<string, string>`. If any tools make use of this property, they should have the `class: sbg:MetadataRequirement` listed in the `requirements` array.
 
 To set the metadata map on output files, use the `sbg:metadata` property on the output binding. This should be a map, but you may also use expressions for values (the `$self` variable will refer to individual files captured by glob).
