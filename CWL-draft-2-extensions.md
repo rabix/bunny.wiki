@@ -17,7 +17,7 @@ hints:
 
 ## Expression context
 
-In all expressions, at runtime, `$job` variable is bound to an object with `inputs` property which holds the inputs for the run of the tool, as a map of port_id->value (without leading "#" on port ID).
+Most SB tools may use a custom draft-2 expression engine. For this engine, in all expressions at runtime, `$job` variable is bound to an object with `inputs` property which holds the inputs for the run of the tool, as a map of port_id->value (without leading "#" on port ID).
 
 Additionally, the `$job` object has the `allocatedResources` property which is an object with `cpu` and `mem` fields. These hold the allocated number of cores and megabytes of RAM.
 
@@ -44,3 +44,18 @@ For inputs with this property set, all files on that input will be linked or cop
 File objects may contain an additional property `metadata`, which is a `Map<string, string>`. If any tools make use of this property, they should have the `class: sbg:MetadataRequirement` listed in the `requirements` array.
 
 To set the metadata map on output files, use the `sbg:metadata` property on the output binding. This should be a map, but you may also use expressions for values (the `$self` variable will refer to individual files captured by glob).
+
+To inherit metadata from files on an input port, use the `sbg:inheritMetadata` property on output bindings. The value should be the input ID with leading "#". In case of multiple input files on same port, the inherited metadata will only have the values common for all input files on that port.
+
+Example:
+
+```yaml
+outputs:
+  - id: out_file
+    outputBinding:
+      glob: *.ext
+      sbg:inheritMetadata: "#in_file"
+      sbg:metadata:
+        fileFormat: tsv
+        sampleName: {class: Expression, script: $self.path.split('/').pop().split('.').slice(-1)}
+```
