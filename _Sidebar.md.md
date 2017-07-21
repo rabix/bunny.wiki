@@ -1,9 +1,9 @@
 * [Rabix Executor Home](Home):
     * [Quickstart](Quickstart)
     * [Command line reference](Command-line-reference)
-    * [Configuration](rabix-executor-configuration)
-    * [Folder structure](rabix-executor-folder-structure)
-    * [Setting up Rabix Executor with a TES Server](setting-up-rabix-executor-with-a-tes-server)
+    * [Configuration](Configuration)
+    * [Folder structure](Folder-structure)
+    * [Setting up Rabix Executor with a TES Server](Setting-up-Rabix-Executor-with-a-TES-server)
 
 * Additional resources:
     * [CWL draft 2 extensions](CWL-draft-2-extensions)
