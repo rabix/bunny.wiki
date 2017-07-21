@@ -24,4 +24,5 @@ The app subdirectories will be, again, named according to the `APP-DATETIME` pat
 Scatter can be enabled on a tool's input port in order to parallelize processing of each file from a file list that is provided on that input port. Namely, when **Scatter** is enabled, the tool iterates over the files provided on the scattered input, while the rest of the inputs remain fixed. Learn more about [Scatter](http://docs.sevenbridges.com/docs/the-workflow-editor#section-create-one-job-per-input-using-scatter).
 
 In terms of folder structure, when **Scatter** is enabled on an input port, the working directory of the tool that contains the input port will have several subdirectories - each subdirectory corresponding to the one input file on the scattered input port.
+
 ![Folder structure - scatter](folder-structure-scatter.png)
