@@ -15,7 +15,7 @@ The first directory that is created within the execution directory is named afte
 ### Workflow
 When executing a workflow, the first directory that is created within the execution directory is named after the `APP-DATETIME` pattern. Within this directory, there will be a subdirectory named `root`. Each tool that is present in the workflow will have its own subdirectory within the `root` directory, as shown below:
 
-![Folder structure - workflow](folder-structure-workflow.png)
+<img src="folder-structure-workflow.png" alt="Folder structure - workflow" width="350">
 
 The app subdirectories will be, again, named according to the `APP-DATETIME` pattern, for each app that is specified in the app CWL file.
 
