@@ -8,14 +8,14 @@ The base directory for each execution is located in the same directory as the CW
 ### Command line tool
 When executing a command line tool, the structure of files and folders resulting from the execution will be as shown below:
 
-![Folder structure - Command line tool](folder-structure-tool.png | width=350)
+![Folder structure - Command line tool](folder-structure-tool.png)
 
 The first directory that is created within the execution directory is named after the `APP-DATETIME` pattern described above, and it has a subdirectory named `root`. Since you are executing a command line tool, all files resulting from the execution will be placed directly inside the `<APP-DATETIME>/root` directory.
 
 ### Workflow
 When executing a workflow, the first directory that is created within the execution directory is named after the `APP-DATETIME` pattern. Within this directory, there will be a subdirectory named `root`. Each tool that is present in the workflow will have its own subdirectory within the `root` directory, as shown below:
 
-![Folder structure - workflow](folder-structure-workflow.png | width=350)
+![Folder structure - workflow](folder-structure-workflow.png)
 
 The app subdirectories will be, again, named according to the `APP-DATETIME` pattern, for each app that is specified in the app CWL file.
 
@@ -25,4 +25,4 @@ Scatter can be enabled on a tool's input port in order to parallelize processing
 
 In terms of folder structure, when **Scatter** is enabled on an input port, the working directory of the tool that contains the input port will have several subdirectories - each subdirectory corresponding to the one input file on the scattered input port.
 
-![Folder structure - scatter](folder-structure-scatter.png | width=520)
+![Folder structure - scatter](folder-structure-scatter.png)
