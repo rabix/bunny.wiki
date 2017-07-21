@@ -1,6 +1,6 @@
 * [Rabix Executor Home](Home):
     * [Quickstart](Quickstart)
-    * [Command line reference](rabix-executor-command-line-reference)
+    * [Command line reference](Command-line-reference)
     * [Configuration](rabix-executor-configuration)
     * [Folder structure](rabix-executor-folder-structure)
     * [Setting up Rabix Executor with a TES Server](setting-up-rabix-executor-with-a-tes-server)
