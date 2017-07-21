@@ -1,5 +1,5 @@
 * [Rabix Executor Home](Home):
-    * [Quickstart](rabix-executor-quickstart)
+    * [Quickstart](Quickstart)
     * [Command line reference](rabix-executor-command-line-reference)
     * [Configuration](rabix-executor-configuration)
     * [Folder structure](rabix-executor-folder-structure)
