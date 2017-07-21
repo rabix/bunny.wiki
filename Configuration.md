@@ -1,6 +1,6 @@
 Rabix Executor configuration parameters are stored in its configuration file named **core.properties**. By default, the configuration file is located in the **config** subdirectory.
 
-If necessary, you are able to point to a different folder where the **config** file is stored, using the `-c` option in the command line on execution (see [Command line reference](Command-line-reference) for more details).
+If necessary, you are able to point to a different folder where the config file is stored, using the `-c` option in the command line on execution (see [Command line reference](Command-line-reference) for more details).
 
 The configuration file consists of key - value pairs. The following keys are available:
 
