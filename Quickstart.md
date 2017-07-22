@@ -26,7 +26,7 @@ If you are using macOS, you can install `wget` through a package manager such as
 
 5. Once the download and unpacking are done, use the `cd` command to navigate to the folder containing the downloaded package:
 ```bash
-cd rabix-backend-local-1.0.0
+cd rabix-cli-1.0.0
 ```
 
 You are now ready to start using the Rabix Executor.
@@ -49,9 +49,9 @@ This will execute the dna2protein workflow described above. Once the execution h
   "output_protein" : {
     "checksum" : "sha1$55adf0ec2ecc6aee57a774d48216ac5a97d6e5ba",
     "class" : "File",
-    "location" : "/Users/rfranklin/Rabix/rabix-backend-local-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
+    "location" : "/Users/rfranklin/Rabix/rabix-cli-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
     "name" : "protein.txt",
-    "path" : "/Users/rfranklin/Rabix/rabix-backend-local-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
+    "path" : "/Users/rfranklin/Rabix/rabix-cli-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
     "secondaryFiles" : [ ],
     "size" : 9
   }
@@ -62,7 +62,7 @@ The path to your output file is provided in the "path" field.
 
 2. Copy the path and execute the following command in the terminal, making sure to replace the path below with the one you copied in the previous step.
 ```bash
-less /Users/rfranklin/Rabix/rabix-backend-local-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt
+less /Users/rfranklin/Rabix/rabix-cli-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt
 ```
 
 You can see the content of the output file produced by this sample workflow. Press **Q** on the keyboard to return to your terminal screen.
