@@ -7,24 +7,14 @@ Rabix is an open-source development project for creating and running computation
 
 ### Downloading Rabix Executor
 1. Open the terminal on your computer.
-2. Create a new folder named `rabix` anywhere on your local machine:
-```bash
-mkdir rabix
-```
-
-3. Navigate to the newly created folder:
-```bash
-cd rabix
-```
-
-4. Enter the following command:
+2. Enter the following command:
 ```bash
 wget https://github.com/rabix/bunny/releases/download/v1.0.0/rabix-1.0.0.tar.gz && tar -zxvf rabix-1.0.0.tar.gz
 ```
 
 If you are using macOS, you can install `wget` through a package manager such as [Homebrew](https://brew.sh/).
 
-5. Once the download and unpacking are done, use the `cd` command to navigate to the folder containing the downloaded package:
+3. Once the download and unpacking are done, use the `cd` command to navigate to the folder containing the downloaded package:
 ```bash
 cd rabix-cli-1.0.0
 ```
