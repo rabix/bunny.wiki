@@ -9,14 +9,14 @@ Rabix is an open-source development project for creating and running computation
 1. Open the terminal on your computer.
 2. Enter the following command:
 ```bash
-wget https://github.com/rabix/bunny/releases/download/v1.0.0/rabix-1.0.0.tar.gz && tar -zxvf rabix-1.0.0.tar.gz
+wget https://github.com/rabix/bunny/releases/download/v1.0.1/rabix-1.0.1.tar.gz && tar -zxvf rabix-1.0.1.tar.gz
 ```
 
 If you are using macOS, you can install `wget` through a package manager such as [Homebrew](https://brew.sh/).
 
 3. Once the download and unpacking are done, use the `cd` command to navigate to the folder containing the downloaded package:
 ```bash
-cd rabix-cli-1.0.0
+cd rabix-cli-1.0.1
 ```
 
 You are now ready to start using the Rabix Executor.
@@ -39,9 +39,9 @@ This will execute the dna2protein workflow described above. Once the execution h
   "output_protein" : {
     "checksum" : "sha1$55adf0ec2ecc6aee57a774d48216ac5a97d6e5ba",
     "class" : "File",
-    "location" : "/Users/rfranklin/Rabix/rabix-cli-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
+    "location" : "/Users/rfranklin/Rabix/rabix-cli-1.0.1/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
     "name" : "protein.txt",
-    "path" : "/Users/rfranklin/Rabix/rabix-cli-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
+    "path" : "/Users/rfranklin/Rabix/rabix-cli-1.0.1/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt",
     "secondaryFiles" : [ ],
     "size" : 9
   }
@@ -52,7 +52,7 @@ The path to your output file is provided in the "path" field.
 
 2. Copy the path and execute the following command in the terminal, making sure to replace the path below with the one you copied in the previous step.
 ```bash
-less /Users/rfranklin/Rabix/rabix-cli-1.0.0/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt
+less /Users/rfranklin/Rabix/rabix-cli-1.0.1/examples/dna2protein/dna2protein.cwl-20170404145015326/root/Translate/protein.txt
 ```
 
 You can see the content of the output file produced by this sample workflow. Press **Q** on the keyboard to return to your terminal screen.
