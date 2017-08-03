@@ -29,7 +29,7 @@ The downloaded .tar.gz package also includes a folder with sample CWL files that
 In this example we will execute the dna2protein workflow:
 1. In the folder where the Rabix Executor package has been unpacked execute the following command:
 ```bash
-./rabix examples/dna2protein/translate.cwl.json examples/dna2protein/inputs.json
+./rabix examples/dna2protein/dna2protein.cwl.json examples/dna2protein/inputs.json
 ```
 
 This will execute the dna2protein workflow described above. Once the execution has been completed, the output is displayed in the terminal. You should see something similar to:
